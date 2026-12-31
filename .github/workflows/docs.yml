@@ -46,12 +46,7 @@ jobs:
           cp docs/PROJECT_TIMELINE.md  vitepress/project-timeline.md
           cp TODO.md                   vitepress/todo.md
           mkdir -p vitepress/adr
-          cp docs/adr/README.md        vitepress/adr/README.md
-          cp docs/adr/001-cloudflare-workers-platform.md    vitepress/adr/001-cloudflare-workers-platform.md
-          cp docs/adr/002-community-context-image-prompts.md vitepress/adr/002-community-context-image-prompts.md
-          cp docs/adr/003-security-headers.md               vitepress/adr/003-security-headers.md
-          cp docs/adr/004-no-query-param-secrets.md         vitepress/adr/004-no-query-param-secrets.md
-          cp docs/adr/005-deploy-gate-ci.md                 vitepress/adr/005-deploy-gate-ci.md
+          cp docs/adr/*.md             vitepress/adr/
 
       - name: Build VitePress
         run: npx vitepress build vitepress
